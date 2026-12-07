@@ -6,6 +6,8 @@ Use this GitHub organization to find public software releases, check device comp
 
 [![Releases](https://img.shields.io/badge/Software-Releases-0969da?logo=github)](https://github.com/GalileoRoboticsHQ/software-releases/releases) [![Download guide](https://img.shields.io/badge/Documentation-Download%20Guide-2ea44f?logo=readthedocs&logoColor=white)](https://github.com/GalileoRoboticsHQ/software-releases#download-software)
 
+[![Robot App Download](https://img.shields.io/badge/Robot%20App-Download-0969da)](https://www.galileotime.com/zh/download/download) [![Bilibili](https://img.shields.io/badge/Bilibili-00A1D6?logo=bilibili&logoColor=white)](https://space.bilibili.com/3546949395417560) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@Galileo-technology) [![Total Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2FGalileoRoboticsHQ&query=%24.public_repos&label=Total%20Repos&logo=github)](https://github.com/orgs/GalileoRoboticsHQ/repositories) [![Total Stars](https://img.shields.io/github/stars/GalileoRoboticsHQ?label=Total%20Stars&logo=github)](https://github.com/orgs/GalileoRoboticsHQ/repositories)
+
 ## Public projects and resources
 
 | Title | Description | Stars | Forks |
