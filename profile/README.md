@@ -1,12 +1,17 @@
 # Galileo Robotics
 
-This is the GitHub home for Galileo Robotics software downloads and release notes.
+Galileo Robotics develops robotic systems and provides software updates for its products. Use this GitHub organization to find public software releases, check compatibility with your device, and read installation and upgrade instructions.
 
-## Software downloads
+[![Releases](https://img.shields.io/badge/Software-Releases-0969da?logo=github)](https://github.com/GalileoRobotics/software-releases/releases) [![Download guide](https://img.shields.io/badge/Documentation-Download%20Guide-2ea44f?logo=readthedocs&logoColor=white)](https://github.com/GalileoRobotics/software-releases#download-software)
 
-| Resource | Description |
-| --- | --- |
-| [Software Releases](https://github.com/GalileoRobotics/software-releases/releases) | Browse public releases, installation packages, and version history. |
-| [Download guide](https://github.com/GalileoRobotics/software-releases#download-software) | Find the right package for your device model and operating system. |
+## Public projects and resources
 
-Check the supported device models and read the installation instructions for your chosen version before installing or upgrading.
+| Title | Description | Stars | Forks |
+| --- | --- | :---: | :---: |
+| [Software Releases](https://github.com/GalileoRobotics/software-releases) | Public distribution repository for Galileo Robotics software. See [Releases](https://github.com/GalileoRobotics/software-releases/releases) for version history, release notes, and installation packages as they become available. | [![GitHub stars](https://img.shields.io/github/stars/GalileoRobotics/software-releases?style=flat-square)](https://github.com/GalileoRobotics/software-releases/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/GalileoRobotics/software-releases?style=flat-square)](https://github.com/GalileoRobotics/software-releases/forks) |
+
+## How to download
+
+1. Open the [Releases page](https://github.com/GalileoRobotics/software-releases/releases) and choose a release for your device model, operating system, and architecture.
+2. Read the release notes for compatibility, prerequisites, and installation or upgrade instructions.
+3. Download the package from **Assets**. If a SHA-256 checksum is provided, verify it before installation.
